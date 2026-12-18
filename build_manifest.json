@@ -1,0 +1,825 @@
+{
+  "configs": {
+    "baselines": {
+      "files": [
+        {
+          "path": "data/baselines/evaluation-872013-official.parquet",
+          "rows": 332895,
+          "sha256": "c1444fbc7821a8731aae2d8b4e799cfe41e065ba32a1441b6a64b1659943458b"
+        },
+        {
+          "path": "data/baselines/evaluation-872028-official.parquet",
+          "rows": 332895,
+          "sha256": "899321ba61e8d57b053a9403e990aef419ed186cb744d89515be61073006d45f"
+        },
+        {
+          "path": "data/baselines/evaluation-872029-official.parquet",
+          "rows": 332895,
+          "sha256": "98131179c098309e8937541a93c7872b87507c69acde7a668058a9be426e8a16"
+        },
+        {
+          "path": "data/baselines/evaluation-872030-official.parquet",
+          "rows": 332895,
+          "sha256": "6a8fda37a4791de74477d5b103da0ae0fe8dc8d25c402d6def219f91b37f38b4"
+        },
+        {
+          "path": "data/baselines/evaluation-872031-official.parquet",
+          "rows": 332895,
+          "sha256": "3c6a159fe0535e6f549029928fff102a91eb8edad94a689966cde2faedb67d0e"
+        },
+        {
+          "path": "data/baselines/evaluation-873001-official.parquet",
+          "rows": 332895,
+          "sha256": "60d1dfe289ccd645f8f470dccc93ab572e61d76722e390d1c9baded5248418f9"
+        },
+        {
+          "path": "data/baselines/evaluation-873002-official.parquet",
+          "rows": 363242,
+          "sha256": "c4a69193d334f1fcb723a32dc70d269d055df36a68781ab355d6035244cff942"
+        },
+        {
+          "path": "data/baselines/evaluation-gemini-alt.parquet",
+          "rows": 277851,
+          "sha256": "bb49311c6251a862cff71f5c8a5b292c49a709db5192db896a3f1ef4507a1d10"
+        },
+        {
+          "path": "data/baselines/evaluation-gemini-official.parquet",
+          "rows": 277851,
+          "sha256": "538df296d5c28aaf7a373d641da80c466ebb6867ba69c9fff9a7a1e82ede0c63"
+        },
+        {
+          "path": "data/baselines/evaluation-gemma-alt.parquet",
+          "rows": 363242,
+          "sha256": "b2a5773707f864dd675b62006b5b333d4bdaf5cdb6195677a2e045c081cd5dbe"
+        },
+        {
+          "path": "data/baselines/evaluation-gemma-official.parquet",
+          "rows": 363242,
+          "sha256": "6232f2d31c436ffd2cc5332d471c38ba18e8ba2f4191a8c79aadbdbd95f329e2"
+        },
+        {
+          "path": "data/baselines/evaluation-gemma4_no_thinking-alt.parquet",
+          "rows": 363242,
+          "sha256": "644ffcb47944a43c8f103bc2b35e25eec9fff52d55c2e9b0a54e926e63490271"
+        },
+        {
+          "path": "data/baselines/evaluation-gemma4_no_thinking-official.parquet",
+          "rows": 363242,
+          "sha256": "ce5e2b9243249b1d3a0368205583d0da65272bc349e55676026e073eb503047b"
+        },
+        {
+          "path": "data/baselines/evaluation-gemma_ref-alt.parquet",
+          "rows": 363242,
+          "sha256": "906149c476d9c5f9499e9c2be5e757199f7f90084c8194a09a32f36a5f4097c2"
+        },
+        {
+          "path": "data/baselines/evaluation-gemma_ref-official.parquet",
+          "rows": 363242,
+          "sha256": "8f1d139413c9ed06ce990cf58b1bde295fb12993c6d09866325d43437a51f7f7"
+        },
+        {
+          "path": "data/baselines/evaluation-gemma_ref_no_thinking-alt.parquet",
+          "rows": 363242,
+          "sha256": "e1e20dad5b1a798d75edc5d25bedbac324a1753c103a80c84f1ac650720204a6"
+        },
+        {
+          "path": "data/baselines/evaluation-gemma_ref_no_thinking-official.parquet",
+          "rows": 363242,
+          "sha256": "1e415e35993c5d6f11ccc32f6a8f3798f2ddd2b98385995402c4c2be0405ed07"
+        },
+        {
+          "path": "data/baselines/evaluation-gpt56_sol_xhigh_no_ref-alt.parquet",
+          "rows": 95323,
+          "sha256": "826ee87d3749cf381ee7ca7e2b7e5d3c8039b96c94c978c51f337f15d4e82c63"
+        },
+        {
+          "path": "data/baselines/evaluation-gpt56_sol_xhigh_no_ref-official.parquet",
+          "rows": 95323,
+          "sha256": "99cf01f01380000ec0542ba051f8eda3276989c03dc68fe42470976985985df2"
+        },
+        {
+          "path": "data/baselines/evaluation-gpt56_terra_no_ref-alt.parquet",
+          "rows": 95323,
+          "sha256": "9b16650407fd922597afa129617df9b75fff9a34980e96f77b74bd55d0c40d89"
+        },
+        {
+          "path": "data/baselines/evaluation-gpt56_terra_no_ref-official.parquet",
+          "rows": 95323,
+          "sha256": "f14b66e11396777710aedcdc8866c25294463fe0dade1f73285f0c0eaa60eba9"
+        },
+        {
+          "path": "data/baselines/evaluation-gpt_56_sol_medium_no_ref-alt.parquet",
+          "rows": 95323,
+          "sha256": "a8f2318a463b7f6b45cebe3880913cb2080689a734feec890bc9547c48186455"
+        },
+        {
+          "path": "data/baselines/evaluation-gpt_56_sol_medium_no_ref-official.parquet",
+          "rows": 95323,
+          "sha256": "d2912c9a802afe5700c0ec1b6dea6e9b875f23dc2b196e71846763c804ce68b7"
+        },
+        {
+          "path": "data/baselines/evaluation-qwen-alt.parquet",
+          "rows": 363242,
+          "sha256": "8c012a2c32bd9374f82e59dd11fd1c400bd7515bf14c5961246aa9bc54c9252b"
+        },
+        {
+          "path": "data/baselines/evaluation-qwen-official.parquet",
+          "rows": 363242,
+          "sha256": "323a69f7adc1eb5d9595ea2c9b0d6fc6ec8fdf74b80a48eaa43f51306ef16464"
+        },
+        {
+          "path": "data/baselines/evaluation-qwen36_no_thinking-alt.parquet",
+          "rows": 363242,
+          "sha256": "63942ac7ba6c649320066829d223d309d28cdd6fb537eb6709c183cd952f4382"
+        },
+        {
+          "path": "data/baselines/evaluation-qwen36_no_thinking-official.parquet",
+          "rows": 363242,
+          "sha256": "43043bb73676ebff27f203b1a45bcac303840bf9167a7fdc2a740b6af44c6e34"
+        },
+        {
+          "path": "data/baselines/evaluation-qwen_ref-alt.parquet",
+          "rows": 363242,
+          "sha256": "683d79ca443824a63658d3956fbeb8020a55500365d9ed7b1774a92684f137ae"
+        },
+        {
+          "path": "data/baselines/evaluation-qwen_ref-official.parquet",
+          "rows": 363242,
+          "sha256": "be8ac08b2d55b0f3f9013cf749c885bd623bf604b295dd8f395a7684d351336e"
+        },
+        {
+          "path": "data/baselines/evaluation-qwen_ref_no_thinking-alt.parquet",
+          "rows": 363242,
+          "sha256": "30253d49bca1666e784febd11f19ac7a958badba4c6add375d0a0aa82d3c0f87"
+        },
+        {
+          "path": "data/baselines/evaluation-qwen_ref_no_thinking-official.parquet",
+          "rows": 363242,
+          "sha256": "af786149cf460ecb2abbff22bcaaa367dca5af2675c4ab7e84adefaae872ede9"
+        },
+        {
+          "path": "data/baselines/evaluation-xcomet_xl_no_ref-official.parquet",
+          "rows": 363242,
+          "sha256": "72fdd67f82e491d14346afc4bb684b5d2a8a151debc540583a677a790fe7e2a6"
+        },
+        {
+          "path": "data/baselines/evaluation-xcomet_xl_ref-official.parquet",
+          "rows": 363242,
+          "sha256": "c1886a257f82d6ace7de43cfb8c7f7ab054bd735b0306a882528c486d31cd9a7"
+        },
+        {
+          "path": "data/baselines/evaluation-xcomet_xxl_no_ref-official.parquet",
+          "rows": 363242,
+          "sha256": "b7e73d04d2f61ec42e0025e90e580971595eb9baec48d0fc720202f49657e734"
+        },
+        {
+          "path": "data/baselines/evaluation-xcomet_xxl_ref-official.parquet",
+          "rows": 363242,
+          "sha256": "20e3e93906403ea9f80712540b2c55a8d7daace31a89c653673f2e98cad0c730"
+        }
+      ],
+      "rows": 10753092
+    },
+    "challenge_sets": {
+      "files": [
+        {
+          "path": "data/challenge_sets/evaluation-00000.parquet",
+          "rows": 7,
+          "sha256": "243306d1d761a714a43ae7cd966c358cc4137595bd90a5aa01b05f94b0d8619d"
+        }
+      ],
+      "rows": 7
+    },
+    "items": {
+      "files": [
+        {
+          "path": "data/items/evaluation-00000.parquet",
+          "rows": 26885,
+          "sha256": "ebae07b0b27a6603b26a2eaa6561b72ea715935258f7c94aa9697ad48114a1fb"
+        }
+      ],
+      "rows": 26885
+    },
+    "mt_systems": {
+      "files": [
+        {
+          "path": "data/mt_systems/evaluation-00000.parquet",
+          "rows": 55,
+          "sha256": "32055badc5e899567a8b3338af2f4f4cdc8a4a6b1af90197f6f7cd57405431d1"
+        }
+      ],
+      "rows": 55
+    },
+    "pairs": {
+      "files": [
+        {
+          "path": "data/pairs/evaluation-ces-deu.parquet",
+          "rows": 39198,
+          "sha256": "3ab322311d0045f7f3c5144742ced623aa0685d910ec3568210eedb9c5ad4e30"
+        },
+        {
+          "path": "data/pairs/evaluation-ces-ukr.parquet",
+          "rows": 12452,
+          "sha256": "30884b755c01342feb0b13f5b6c21472db37f123452d8f562cb3bcf7b8caba82"
+        },
+        {
+          "path": "data/pairs/evaluation-ces-vie.parquet",
+          "rows": 25498,
+          "sha256": "a72ac862eb2757ac6659e322575e9e48dc1a6b81275f7b2b255100c38a1b8511"
+        },
+        {
+          "path": "data/pairs/evaluation-eng-arb.parquet",
+          "rows": 2792,
+          "sha256": "3a0970ffe33cdf51e47103ded940ed2181fbc7adfdc4b557d8f9bb0fccec20bf"
+        },
+        {
+          "path": "data/pairs/evaluation-eng-arz.parquet",
+          "rows": 12990,
+          "sha256": "c181a885242597ebd77bc42e13d667ecbaa44e32fc9e18571bf9be3b96d262f6"
+        },
+        {
+          "path": "data/pairs/evaluation-eng-bel.parquet",
+          "rows": 10974,
+          "sha256": "638bc794c6b542bc861bb40bcc640f439a1fd57715138d04146aa0acbce3836c"
+        },
+        {
+          "path": "data/pairs/evaluation-eng-ces.parquet",
+          "rows": 16485,
+          "sha256": "19eb385116ef0e734ff86a40766ac8384d58443849608c6d1587d33e3a5ff5ca"
+        },
+        {
+          "path": "data/pairs/evaluation-eng-deu.parquet",
+          "rows": 32901,
+          "sha256": "590371fd7b7241820c58cdaf7c2f480d94d458b4785deb667babbbe369152d20"
+        },
+        {
+          "path": "data/pairs/evaluation-eng-ekk.parquet",
+          "rows": 21004,
+          "sha256": "cdcd884c562220c575059143236f38dc04ea57390c938e0c8d3e09242a6b6f4f"
+        },
+        {
+          "path": "data/pairs/evaluation-eng-ell.parquet",
+          "rows": 2616,
+          "sha256": "5c7fa8609a8f19b132e08ab276da29f6593d199d4638178741b7943516a0c2b1"
+        },
+        {
+          "path": "data/pairs/evaluation-eng-hin.parquet",
+          "rows": 152,
+          "sha256": "5fc15cc060b7fcf650ecde5672d892ee31ceee28afde2d2900eae3563e8616c7"
+        },
+        {
+          "path": "data/pairs/evaluation-eng-hye.parquet",
+          "rows": 10192,
+          "sha256": "f67cca470ce79bc24c6141c1cb33539bf69cce98b429b23f77c5fde06509a8bd"
+        },
+        {
+          "path": "data/pairs/evaluation-eng-ind.parquet",
+          "rows": 10261,
+          "sha256": "3e9fa9adda6473bce321e47124719a7383686649ea859454573d6779af1aa5ef"
+        },
+        {
+          "path": "data/pairs/evaluation-eng-isl.parquet",
+          "rows": 24576,
+          "sha256": "6ee064a54c20017489f0010d0656e49a099ba59f5b62a20016d18891f8fb5fad"
+        },
+        {
+          "path": "data/pairs/evaluation-eng-jpn.parquet",
+          "rows": 2065,
+          "sha256": "3074ef3ae48a7552f10fd3a72e581d2620ecab0081402b5d2e0939373ad979b2"
+        },
+        {
+          "path": "data/pairs/evaluation-eng-kaz.parquet",
+          "rows": 12702,
+          "sha256": "23020b7f1ec2d9f298161dbcd58192e8bda18871ca44fec3efb6a6aefd2bb8d3"
+        },
+        {
+          "path": "data/pairs/evaluation-eng-kor.parquet",
+          "rows": 66,
+          "sha256": "cd0c2162be5e286e4ebbb5fb56d38e5ab19ad70eaffff04a7a9247cfb69a4459"
+        },
+        {
+          "path": "data/pairs/evaluation-eng-lij.parquet",
+          "rows": 11919,
+          "sha256": "bf2010570dea4de59811494666d191cd1f804c646abaffea8ae7979245d22600"
+        },
+        {
+          "path": "data/pairs/evaluation-eng-lld.parquet",
+          "rows": 10152,
+          "sha256": "fb4bb770470fca8dc3d27b7c1a0b4b337e4235dd55aabb6ac2f53c80505b579d"
+        },
+        {
+          "path": "data/pairs/evaluation-eng-rus.parquet",
+          "rows": 16196,
+          "sha256": "867abb2fadd678995dbca4236fd039cd5e66adde066b1918f1e78f2ff61b3ccd"
+        },
+        {
+          "path": "data/pairs/evaluation-eng-sme.parquet",
+          "rows": 13311,
+          "sha256": "116455ae327c36c10870d5fe63e3837602e70726ee50de01442954c5672bd2b0"
+        },
+        {
+          "path": "data/pairs/evaluation-eng-tha.parquet",
+          "rows": 13981,
+          "sha256": "b02d2c44c8373639542fb7120aa576008ade4fd6e49424d77a070251191a44b9"
+        },
+        {
+          "path": "data/pairs/evaluation-eng-ukr.parquet",
+          "rows": 14796,
+          "sha256": "95e8605dc32a49bc2fe77f381a46a7982df11e47d6ebeeb27f479aa0ce458b5f"
+        },
+        {
+          "path": "data/pairs/evaluation-eng-zho_CN.parquet",
+          "rows": 16214,
+          "sha256": "66a0e50608720e1ec5eee4c45d585b57e3a9e3c3b82e35ea41ae9779f9f319b2"
+        },
+        {
+          "path": "data/pairs/evaluation-eng-zho_TW.parquet",
+          "rows": 9100,
+          "sha256": "990ce441e8ca04d97e44b77560fe8c1ebb513adeed23788b0db48464adaf053b"
+        },
+        {
+          "path": "data/pairs/evaluation-jpn-zho_CN.parquet",
+          "rows": 74,
+          "sha256": "20e86d0a5eeafafc74d4a993fc34ad2ada2f9a896e1632da544bc0fbe7c1cf1d"
+        },
+        {
+          "path": "data/pairs/evaluation-zho-eng.parquet",
+          "rows": 120,
+          "sha256": "6fa3676000b64ccf150fc29db19d5bd299aaec5574c3abbf6f5c13d048df07ac"
+        },
+        {
+          "path": "data/pairs/evaluation-zho-jpn.parquet",
+          "rows": 20455,
+          "sha256": "719b91f356f41e29d818df6594707f220b8183f5bb6c9336a20acd3b26f5a54f"
+        }
+      ],
+      "rows": 363242
+    },
+    "submissions": {
+      "files": [
+        {
+          "path": "data/submissions/evaluation-task1-869016.parquet",
+          "rows": 49115,
+          "sha256": "da708b8d28c2a3490841b9da2534efa941b92d04e768be155d757d6909958081"
+        },
+        {
+          "path": "data/submissions/evaluation-task1-871892.parquet",
+          "rows": 95323,
+          "sha256": "55655b904cddacd0c74a85490a5c79a689e640b6c1757ca44274dd53a4969d4a"
+        },
+        {
+          "path": "data/submissions/evaluation-task1-871898.parquet",
+          "rows": 363242,
+          "sha256": "facb5b2fd12ac072a43e32413d2e2df45fccb252cc5942380a04a1a831b9912a"
+        },
+        {
+          "path": "data/submissions/evaluation-task1-872022.parquet",
+          "rows": 95323,
+          "sha256": "3194ddca3467090f67f6f225e2cb02f2053944e024ba9acc1668d9a2fff9489c"
+        },
+        {
+          "path": "data/submissions/evaluation-task1-873483.parquet",
+          "rows": 363242,
+          "sha256": "b855dde0699310b97b923f974ad8c85469a2e656f1f436dbf5817fdea588843c"
+        },
+        {
+          "path": "data/submissions/evaluation-task1-875417.parquet",
+          "rows": 95323,
+          "sha256": "c256c18cacdc3bb65b54edb7bad88b3e4d2e6344aab2e3c8e84f58093bd82589"
+        },
+        {
+          "path": "data/submissions/evaluation-task1-875796.parquet",
+          "rows": 95323,
+          "sha256": "609e20ccf0142ade436aa98298a075ed1c47b07b8561f8bb3c29c3be36e29951"
+        },
+        {
+          "path": "data/submissions/evaluation-task1-875857.parquet",
+          "rows": 149574,
+          "sha256": "5215b5a2f47c182d3715be91dddab740cd542b4abbcd2600c55b1f3a3bf79c9e"
+        },
+        {
+          "path": "data/submissions/evaluation-task1-875859.parquet",
+          "rows": 149574,
+          "sha256": "ee0198e9fdff45770376804b8d33e88d68552e4b7298bc46d739b816c793cb81"
+        },
+        {
+          "path": "data/submissions/evaluation-task1-875860.parquet",
+          "rows": 165351,
+          "sha256": "d593c3ea5151aaea7c9d173f91a4f75cbe96c584c0d135d6bab29690157b38ab"
+        },
+        {
+          "path": "data/submissions/evaluation-task1-875921.parquet",
+          "rows": 10327,
+          "sha256": "e7aa9e084f76a81080e9d9a9539bb05aee721f3a5244f4ae46e3a3ab0fff3e4e"
+        },
+        {
+          "path": "data/submissions/evaluation-task1-876224.parquet",
+          "rows": 164441,
+          "sha256": "c7f8e98f01815615cda49f4ab3012160bcda8a14752c2b06dde67cd213c03533"
+        },
+        {
+          "path": "data/submissions/evaluation-task1-876237.parquet",
+          "rows": 120011,
+          "sha256": "8c2be9cd622ba197659f4e3393b17fa7a0c664b15ef9aaf3a7cb3d3ad5380818"
+        },
+        {
+          "path": "data/submissions/evaluation-task1-876238.parquet",
+          "rows": 120011,
+          "sha256": "f615e9111b863eb2cf658d8ebe0e297e8bafc4e5080ef43d346910c649319b0e"
+        },
+        {
+          "path": "data/submissions/evaluation-task1-876357.parquet",
+          "rows": 363242,
+          "sha256": "7ba8968decd70665b3892587b299e33e986679be12286063c88767161001092b"
+        },
+        {
+          "path": "data/submissions/evaluation-task1-876365.parquet",
+          "rows": 363242,
+          "sha256": "a42a958b75c408d2a5e837129a4f711f1883ff80ac3f8a81e0c3c3df950371df"
+        },
+        {
+          "path": "data/submissions/evaluation-task1-876421.parquet",
+          "rows": 363242,
+          "sha256": "bd2ffdd58b06b2613fae7230199439a12f5d989bf9624bc6c22e058a653c6d8f"
+        },
+        {
+          "path": "data/submissions/evaluation-task2-867652.parquet",
+          "rows": 252923,
+          "sha256": "6995ed4459d943152532ea151f6aa65239bc22d2a26aa15b9cff5dbef6aa3eb3"
+        },
+        {
+          "path": "data/submissions/evaluation-task2-869543.parquet",
+          "rows": 363242,
+          "sha256": "4e913a5583c4ca1dc165668964e4b98a0488e5bad438e57972b5f43117b6e111"
+        },
+        {
+          "path": "data/submissions/evaluation-task2-869546.parquet",
+          "rows": 363242,
+          "sha256": "4948c79080dcbcf4c459cb606a05c5865340927d14e82a19ad228e6f3835ee3d"
+        },
+        {
+          "path": "data/submissions/evaluation-task2-869552.parquet",
+          "rows": 363242,
+          "sha256": "628ce57cf211878e9fa32e38bd2f65c03adb266a7b446982763038517360fde5"
+        },
+        {
+          "path": "data/submissions/evaluation-task2-870257.parquet",
+          "rows": 363242,
+          "sha256": "bf0b0be954efabd53e22407e5c52ba20073730960dae28fea8c6d8afd4cea9f4"
+        },
+        {
+          "path": "data/submissions/evaluation-task2-870554.parquet",
+          "rows": 363242,
+          "sha256": "06f3afd3eb8eed2c952f6d45f67c925b86fcf06b8bc3dd5ce8eeb573f65095e7"
+        },
+        {
+          "path": "data/submissions/evaluation-task2-870859.parquet",
+          "rows": 252923,
+          "sha256": "42e46d338bf89669df10bdde64988048b6f68f16e2f9ef07830dd13ccca828a7"
+        },
+        {
+          "path": "data/submissions/evaluation-task2-871298.parquet",
+          "rows": 363242,
+          "sha256": "7481a1c566e023d83c61fd70a2a35628fda87b1c7384d524eb2b9adce74e50dc"
+        },
+        {
+          "path": "data/submissions/evaluation-task2-871400.parquet",
+          "rows": 363242,
+          "sha256": "7fe66efd6f66256039249f8322dcc721b4abe94f3089f1cbaba8b8446ed2cc31"
+        },
+        {
+          "path": "data/submissions/evaluation-task2-871401.parquet",
+          "rows": 363242,
+          "sha256": "2c80a4f59aeb818e809945459269eede7ec6415bd8e4bc598d3093984fa0e9c4"
+        },
+        {
+          "path": "data/submissions/evaluation-task2-872032.parquet",
+          "rows": 95323,
+          "sha256": "4358ca2949c43704429ef9f01e55cc7e217d3a529340d78f92ce5a9d8eaf481d"
+        },
+        {
+          "path": "data/submissions/evaluation-task2-872033.parquet",
+          "rows": 95323,
+          "sha256": "dc7cd1989253be7ffc4bf540563fc883e6a7213fcae4367ac51a86d5cdf84d75"
+        },
+        {
+          "path": "data/submissions/evaluation-task2-872328.parquet",
+          "rows": 363242,
+          "sha256": "a73d57c2e74521889c1cc84f15e05a0ec9210183439425ed2eed7997291b35bf"
+        },
+        {
+          "path": "data/submissions/evaluation-task2-875949.parquet",
+          "rows": 363242,
+          "sha256": "b92bdefe7b34243ad49f940a78710c6650419f8b555d0df3a65a382451275708"
+        },
+        {
+          "path": "data/submissions/evaluation-task2-876039.parquet",
+          "rows": 95323,
+          "sha256": "1b2605ce53fc09e11eb5ce5d3566c38e0fa1c0601a7faf5552e7c1db5f81bf0b"
+        },
+        {
+          "path": "data/submissions/evaluation-task2-876059.parquet",
+          "rows": 149574,
+          "sha256": "a3743806c2c8751643a0b8c1635b181a9b842f7da119f53669bbec32c43fd221"
+        },
+        {
+          "path": "data/submissions/evaluation-task2-876231.parquet",
+          "rows": 363242,
+          "sha256": "e7fe19f2ac5c5075b1bb9bb3f30ce5ae4a7b87461ef66d62e1909bbed9c8a27b"
+        },
+        {
+          "path": "data/submissions/evaluation-task2-876242.parquet",
+          "rows": 120011,
+          "sha256": "5e19e973127ce5a9fe3322e67eee4815371d3fb9836b06441f92bc35f7a0e06f"
+        },
+        {
+          "path": "data/submissions/evaluation-task2-876244.parquet",
+          "rows": 120011,
+          "sha256": "5229a01d73409d9d92d9b4f7681fb66c4d2fabacc73df2a5c82a63f2a15ad460"
+        },
+        {
+          "path": "data/submissions/evaluation-task2-876271.parquet",
+          "rows": 363242,
+          "sha256": "27042ff471fd61eeda59f52b58a54dc760b7f95a873765d61a2f1b87fd72f1be"
+        },
+        {
+          "path": "data/submissions/evaluation-task3-869556.parquet",
+          "rows": 363242,
+          "sha256": "e9e038e2c5c0dde496b9e9b8e608aee9465bf6ce63850824854b4be6e389a867"
+        },
+        {
+          "path": "data/submissions/evaluation-task3-869557.parquet",
+          "rows": 363242,
+          "sha256": "c3dd0f1f4ac5e99a5a2bb67f428996c270b775cf40f1dd026ed6ecd0ae81877d"
+        },
+        {
+          "path": "data/submissions/evaluation-task3-870955.parquet",
+          "rows": 252923,
+          "sha256": "8891e8ddc0b3530f5dea5af36649c2a3f1108eaae1b46bd6f3d21c3e8e865a9b"
+        },
+        {
+          "path": "data/submissions/evaluation-task3-870958.parquet",
+          "rows": 252923,
+          "sha256": "efdc0f0c4045ab6f21e222f3de69a04992355c2fedb94cd397cb6301b0c61c68"
+        },
+        {
+          "path": "data/submissions/evaluation-task3-871721.parquet",
+          "rows": 363242,
+          "sha256": "2badf38e27c572442776a3843e3c5abe27659476fe90059b48372243748da42c"
+        },
+        {
+          "path": "data/submissions/evaluation-task3-872036.parquet",
+          "rows": 95323,
+          "sha256": "1e6522af68d9f13eff23456c3826225c861eab9c009ef7df80d20a95cee9e4a5"
+        },
+        {
+          "path": "data/submissions/evaluation-task3-872037.parquet",
+          "rows": 95323,
+          "sha256": "ed51473fd24010e4e05d37857b726bd7b2c163b67e37dc0ccc4c628a4a9c4b25"
+        },
+        {
+          "path": "data/submissions/evaluation-task3-874374.parquet",
+          "rows": 363242,
+          "sha256": "432f1359a552293c4b0e1868d22bbf0939700a6a0e31e95812c52f96f10f370a"
+        },
+        {
+          "path": "data/submissions/evaluation-task3-875519.parquet",
+          "rows": 73179,
+          "sha256": "e28cb178b7314e9533640da7594cdcc71832a6402bfd6ff2e1ba6fceb0a390fd"
+        },
+        {
+          "path": "data/submissions/evaluation-task3-875520.parquet",
+          "rows": 73179,
+          "sha256": "1d3f57f23ab266d0ce37ab839e541ea3de39f32f8f948160c9afa15d7335316c"
+        },
+        {
+          "path": "data/submissions/evaluation-task3-876247.parquet",
+          "rows": 120011,
+          "sha256": "a82b1b9d586c6f472a55e3d424d0c302e61a94ed6009ab1d46cf06ff6d923945"
+        },
+        {
+          "path": "data/submissions/evaluation-task3-876248.parquet",
+          "rows": 120011,
+          "sha256": "43abd77387fd706e00d07a85353e2ac7bd8a0114dbc8e2f2cb80be83cd884a29"
+        },
+        {
+          "path": "data/submissions/evaluation-task3-876250.parquet",
+          "rows": 95323,
+          "sha256": "dd53c840099c66a6260579487b6bb2ca53424e908eff28b0a7fa85e19c3b54fb"
+        }
+      ],
+      "rows": 11297384
+    },
+    "systems": {
+      "files": [
+        {
+          "path": "data/systems/evaluation-00000.parquet",
+          "rows": 73,
+          "sha256": "1e22a5e39ee7d6ac96ebc82cdd7f71b55075be7568a0138b8595cfc5ba89e505"
+        }
+      ],
+      "rows": 73
+    }
+  },
+  "git_commit": "162d19dbc770986fae5e207241145b4e7ba7a488",
+  "git_dirty": false,
+  "grand_sha256": "a61675552cebb68fb8303cf08a23fbec31e5bb4e0bd26a1fdee1a9bfafc2fb7a",
+  "pyarrow_version": "23.0.1",
+  "stats": {
+    "baseline_alt_rows": 3469756,
+    "baseline_alt_runs": 12,
+    "coverage": [
+      {
+        "is_priority": true,
+        "lp": "ces-deu",
+        "pairs": 13578,
+        "ref_type": "native",
+        "src_items": 438
+      },
+      {
+        "is_priority": false,
+        "lp": "ces-ukr",
+        "pairs": 12035,
+        "ref_type": "none",
+        "src_items": 415
+      },
+      {
+        "is_priority": true,
+        "lp": "ces-vie",
+        "pairs": 12958,
+        "ref_type": "native",
+        "src_items": 418
+      },
+      {
+        "is_priority": true,
+        "lp": "eng-arz",
+        "pairs": 12990,
+        "ref_type": "postedit",
+        "src_items": 433
+      },
+      {
+        "is_priority": false,
+        "lp": "eng-bel",
+        "pairs": 10974,
+        "ref_type": "pseudo",
+        "src_items": 354
+      },
+      {
+        "is_priority": false,
+        "lp": "eng-ces",
+        "pairs": 13440,
+        "ref_type": "postedit",
+        "src_items": 448
+      },
+      {
+        "is_priority": false,
+        "lp": "eng-deu",
+        "pairs": 13770,
+        "ref_type": "postedit",
+        "src_items": 459
+      },
+      {
+        "is_priority": true,
+        "lp": "eng-ekk",
+        "pairs": 10680,
+        "ref_type": "native",
+        "src_items": 356
+      },
+      {
+        "is_priority": false,
+        "lp": "eng-hye",
+        "pairs": 10192,
+        "ref_type": "pseudo",
+        "src_items": 364
+      },
+      {
+        "is_priority": true,
+        "lp": "eng-ind",
+        "pairs": 10261,
+        "ref_type": "pseudo",
+        "src_items": 331
+      },
+      {
+        "is_priority": true,
+        "lp": "eng-isl",
+        "pairs": 11160,
+        "ref_type": "native",
+        "src_items": 360
+      },
+      {
+        "is_priority": false,
+        "lp": "eng-kaz",
+        "pairs": 12702,
+        "ref_type": "pseudo",
+        "src_items": 438
+      },
+      {
+        "is_priority": false,
+        "lp": "eng-lij",
+        "pairs": 11919,
+        "ref_type": "native",
+        "src_items": 411
+      },
+      {
+        "is_priority": false,
+        "lp": "eng-lld",
+        "pairs": 10152,
+        "ref_type": "native",
+        "src_items": 376
+      },
+      {
+        "is_priority": false,
+        "lp": "eng-rus",
+        "pairs": 13206,
+        "ref_type": "pseudo",
+        "src_items": 426
+      },
+      {
+        "is_priority": true,
+        "lp": "eng-sme",
+        "pairs": 13311,
+        "ref_type": "native",
+        "src_items": 493
+      },
+      {
+        "is_priority": false,
+        "lp": "eng-tha",
+        "pairs": 13981,
+        "ref_type": "pseudo",
+        "src_items": 451
+      },
+      {
+        "is_priority": false,
+        "lp": "eng-ukr",
+        "pairs": 12180,
+        "ref_type": "pseudo",
+        "src_items": 406
+      },
+      {
+        "is_priority": false,
+        "lp": "eng-zho_CN",
+        "pairs": 13949,
+        "ref_type": "pseudo",
+        "src_items": 481
+      },
+      {
+        "is_priority": false,
+        "lp": "eng-zho_TW",
+        "pairs": 9100,
+        "ref_type": "pseudo",
+        "src_items": 325
+      },
+      {
+        "is_priority": true,
+        "lp": "zho-jpn",
+        "pairs": 10385,
+        "ref_type": "postedit",
+        "src_items": 335
+      }
+    ],
+    "hyp_empty_exact": 3689,
+    "hyp_whitespace_only": 96,
+    "languages": [
+      "arb",
+      "arz",
+      "bel",
+      "ces",
+      "deu",
+      "ekk",
+      "ell",
+      "eng",
+      "hin",
+      "hye",
+      "ind",
+      "isl",
+      "jpn",
+      "kaz",
+      "kor",
+      "lij",
+      "lld",
+      "rus",
+      "sme",
+      "tha",
+      "ukr",
+      "vie",
+      "zho"
+    ],
+    "reference_candidates": 18021,
+    "reference_candidates_by_system_type": {
+      "challenge_hyp": 1119,
+      "human_postedit": 1714,
+      "human_scratch": 2888,
+      "mt": 8673,
+      "pseudo_ref": 3627
+    },
+    "rows": {
+      "baselines": 10753092,
+      "challenge_sets": 7,
+      "items": 26885,
+      "mt_systems": 55,
+      "pairs": 363242,
+      "submissions": 11297384,
+      "systems": 73
+    }
+  }
+}
